@@ -1,6 +1,7 @@
 # UCSD RoboCar · Team 5
 
 Drive the car with a gamepad and capture OAK-D video and LiDAR scans in one numbered run. Use the video to train a 3D Gaussian splat or the laser scans to build a 2D occupancy map.
+Link to the presentation: https://docs.google.com/presentation/d/1sUqdZmD5JCKdZTxtylmCmj8ZbdGTkvFY_pnFDYdO26w/edit?usp=sharing
 
 ## Start on the car
 

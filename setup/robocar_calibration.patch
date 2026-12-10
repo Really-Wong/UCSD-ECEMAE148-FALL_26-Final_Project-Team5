@@ -1,0 +1,133 @@
+diff --git a/config/ros_racer_calibration.yaml b/config/ros_racer_calibration.yaml
+index bd3548f..634e5cc 100644
+--- a/config/ros_racer_calibration.yaml
++++ b/config/ros_racer_calibration.yaml
+@@ -1,74 +1,76 @@
+ lane_detection_node: 
+   ros__parameters: 
+     Hue_low : 18 
+-    Hue_high : 50 
+-    Saturation_low : 75 
+-    Saturation_high : 255 
+-    Value_low : 145 
+-    Value_high : 255 
+-    number_of_lines : 100 
+-    error_threshold : 0.16 
+-    Width_min : 15 
+-    Width_max : 112 
+-    gray_lower : 61 
++    Hue_high : 38 
++    Saturation_low : 25 
++    Saturation_high : 220 
++    Value_low : 100 
++    Value_high : 235 
++    number_of_lines : 5 
++    error_threshold : 0.14 
++    Width_min : 18 
++    Width_max : 120 
++    gray_lower : 56 
+     inverted_filter : 0 
+     kernal_size : 3 
+-    erosion_itterations : 1 
++    erosion_itterations : 4 
+     dilation_itterations : 4 
+-    crop_width_decimal  : 0.7 
+-    rows_to_watch_decimal  : 0.2 
+-    rows_offset_decimal  : 0.5
+-    camera_centerline : 0.55 
++    crop_width_decimal : 0.8 
++    rows_to_watch_decimal : 0.7 
++    rows_offset_decimal : 0.4 
++    camera_centerline : 0.5 
++    lane_offset : 0.35 
+ calibration_node: 
+   ros__parameters: 
+     Hue_low : 18 
+-    Hue_high : 50 
+-    Saturation_low : 75 
+-    Saturation_high : 255 
+-    Value_low : 145 
+-    Value_high : 255 
+-    number_of_lines : 100 
+-    error_threshold : 0.16 
+-    Width_min : 15 
+-    Width_max : 112 
+-    gray_lower : 61 
++    Hue_high : 38 
++    Saturation_low : 25 
++    Saturation_high : 220 
++    Value_low : 100 
++    Value_high : 235 
++    number_of_lines : 5 
++    error_threshold : 0.14 
++    Width_min : 18 
++    Width_max : 120 
++    gray_lower : 56 
+     inverted_filter : 0 
+     kernal_size : 3 
+-    erosion_itterations : 1 
++    erosion_itterations : 4 
+     dilation_itterations : 4 
+-    crop_width_decimal  : 0.7 
+-    rows_to_watch_decimal  : 0.2 
+-    rows_offset_decimal  : 0.5
+-    camera_centerline : 0.55 
++    crop_width_decimal : 0.8 
++    rows_to_watch_decimal : 0.7 
++    rows_offset_decimal : 0.4 
++    camera_centerline : 0.5 
++    lane_offset : 0.35 
+ lane_guidance_node: 
+   ros__parameters: 
+-    Kp_steering : 0.8 
+-    Ki_steering : 0.0 
+-    Kd_steering : 0.0 
+-    zero_throttle  : -0.03200000000000003 
+-    max_throttle : 0.382 
+-    min_throttle : 0.363 
+-    error_threshold : 0.16 
+-    max_right_steering : 0.792 
+-    max_left_steering : -0.831 
++    Kp_steering : 0.56 
++    Ki_steering : 0.00 
++    Kd_steering : 0.05 
++    zero_throttle  : 0.0 
++    max_throttle : 0.42 
++    min_throttle : 0.28 
++    error_threshold : 0.14 
++    max_right_steering : 1.0 
++    max_left_steering : -1.0 
+ vesc_twist_node: 
+   ros__parameters: 
+-    max_potential_rpm : 20000 
++    max_rpm : 20000 
+     steering_polarity : 1 
+     throttle_polarity : 1 
+-    zero_throttle  : -0.03200000000000003 
+-    max_throttle : 0.382
+-    min_throttle : 0.363 
+-    max_right_steering : 0.792 
+-    straight_steering : -0.21999999999999997 
+-    max_left_steering : -0.831 
++    zero_throttle  : 0.0 
++    max_throttle : 0.42 
++    min_throttle : 0.28 
++    max_right_steering : 1.0 
++    straight_steering : 0.0 
++    max_left_steering : -1.0 
+ adafruit_twist_node: 
+   ros__parameters: 
+     steering_polarity : 1 
+     throttle_polarity : 1 
+-    zero_throttle  : -0.03200000000000003 
+-    max_throttle : 0.382
+-    min_throttle : 0.363 
+-    max_right_steering : 0.792 
+-    straight_steering : -0.21999999999999997 
+-    max_left_steering : -0.831 
++    zero_throttle  : 0.0 
++    max_throttle : 0.2 
++    min_throttle : 0.1 
++    max_right_steering : 1.0 
++    straight_steering : 0.0 
++    max_left_steering : -1.0 

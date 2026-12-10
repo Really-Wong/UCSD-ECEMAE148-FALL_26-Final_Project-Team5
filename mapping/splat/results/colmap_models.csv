@@ -1,0 +1,3 @@
+clip,source_video_frames,extracted_images,model,registered_images,registered_percent,sparse_points,observations,mean_track_length,mean_observations_per_image,mean_reprojection_error_px
+earlier_clip_01,448,112,0,5,4.46,144,581,4.034722,116.200000,0.346324
+earlier_clip_01,448,112,1,110,98.21,8013,46172,5.762137,419.745455,0.743228
